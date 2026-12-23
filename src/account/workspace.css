@@ -1,0 +1,720 @@
+@import '@fontsource-variable/geist';
+@import '@fontsource-variable/geist-mono';
+
+:root:has(.one.stealth-site),
+.one.stealth-site {
+  --ink: #0c0e10;
+  --plate: #141619;
+  --panel: var(--plate);
+  --paper: #f5f6f7;
+  --field: #101215;
+  --edge: #292d32;
+  --line: var(--edge);
+  --surface: #23262b;
+  --detail: #a4a9b1;
+  --muted: var(--detail);
+  --soft: #c7c9cf;
+  --accent: #ff6a03;
+  --accent-hover: #ff8234;
+  --green: #60deb5;
+  --red: #f67577;
+  --mono: 'Geist Mono Variable', monospace;
+  --font: 'Geist Variable', Arial, sans-serif;
+  --card-gap: 20px;
+  --inset: 26px;
+  --gutter: 32px;
+  --radius: 5px;
+  font: 400 14px/1.45 var(--font);
+  letter-spacing: -0.012em;
+  color: var(--paper);
+  background: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.one.stealth-site {
+  min-height: 100dvh;
+  padding: 0;
+  isolation: isolate;
+}
+.one .container {
+  width: min(100%, 1440px);
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.one main.pv-page {
+  padding-block: 4px 48px;
+}
+.one :is(h1, h2, h3, strong) {
+  font: 600 24px/1.2 var(--font);
+  letter-spacing: -0.04em;
+}
+.one h2,
+.one .pv-card h2 {
+  font: 600 20px/1.25 var(--font);
+  letter-spacing: -0.025em;
+}
+.one h3,
+.one .pv-card h3 {
+  font-size: 17px;
+  letter-spacing: -0.02em;
+}
+.one :is(b, button, .btn) {
+  font-weight: 550;
+}
+.one :is(p, small, summary, .one-note) {
+  color: var(--detail);
+}
+.one small {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.45;
+  margin-top: 4px;
+}
+.one :is(code, .pv-card code) {
+  display: block;
+  font: 400 12px/1.6 var(--mono);
+  color: var(--soft);
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.one :is(.primary, .btn.primary, .weak, .btn.weak, .danger) {
+  display: inline-flex;
+  min-height: 48px;
+  height: auto;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 0;
+  border-radius: 12px;
+  font: 600 15px/1.25 var(--font);
+  padding: 10px 18px;
+  white-space: normal;
+  text-align: center;
+  color: var(--paper);
+  background: var(--surface);
+}
+.one :is(.primary, .btn.primary) {
+  background: var(--accent);
+  color: var(--ink);
+}
+.one .primary:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+.one .weak:hover:not(:disabled) {
+  background: #30343b;
+}
+.one .danger {
+  background: #401e23;
+  color: var(--red);
+}
+.one :is(.link, a:not(.btn), summary):hover {
+  color: var(--accent-hover);
+}
+.one .link {
+  color: var(--paper);
+  white-space: normal;
+}
+.one .icon,
+.one-close {
+  color: var(--detail);
+  background: transparent;
+  border: none;
+}
+.one .pos {
+  color: var(--green);
+}
+.one .neg,
+.one [role='alert'] {
+  color: var(--red);
+}
+.one :is(input:not([type='checkbox'], [type='range']), textarea, select) {
+  background: var(--field);
+  color: var(--paper);
+  border: 1px solid #34393f;
+  border-radius: 11px;
+  min-width: 0;
+  width: 100%;
+  font: 500 15px/1.4 var(--font);
+  padding: 14px 16px;
+  height: auto;
+  min-height: 52px;
+}
+.one label:not(.pair, .pv-check, .order-option) {
+  display: grid;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  color: var(--detail);
+  font-size: 14px;
+  font-weight: 500;
+}
+.one :is(input, textarea, select):focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 1px;
+}
+.one details > summary {
+  cursor: pointer;
+  font-weight: 500;
+}
+.one details[open] > summary {
+  margin-bottom: 14px;
+}
+.one details[open] > :is(p, input, button, a) {
+  display: block;
+  margin-block: 12px;
+}
+.one details,
+.one form {
+  min-width: 0;
+}
+.one :is(.one-card, .pv-card) {
+  background: var(--plate);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius);
+  padding: var(--inset);
+  min-width: 0;
+  box-shadow: none;
+}
+.one :is(.one-stack, .pv-stack) {
+  display: flex;
+  flex-direction: column;
+  gap: var(--card-gap);
+  min-width: 0;
+}
+.one :is(.one-grid, .wallet-grid) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(360px, 34.38vw, 480px);
+  gap: var(--card-gap);
+  align-items: start;
+}
+.one-row,
+.one-actions,
+.one-input,
+.one-note,
+.app-nav,
+.app-nav nav,
+.app-nav nav a,
+.account-links,
+.one-profile,
+.one .quick-links a,
+.market-status,
+.one .market-table h2,
+.one .one-row > a:not(.btn) {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.one-row {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.one-row > * {
+  min-width: 0;
+}
+.one-actions {
+  gap: 12px;
+}
+.one .one-actions > * {
+  flex: 1;
+  min-width: 0;
+  padding-inline: 7px;
+}
+.one svg.lucide {
+  width: 17px;
+  height: 17px;
+}
+.one .app-nav {
+  height: 80px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+.app-nav > a {
+  justify-self: start;
+}
+.app-nav img {
+  display: block;
+  object-fit: contain;
+}
+.app-nav nav {
+  gap: clamp(20px, 3.55vw, 52px);
+}
+.app-nav nav a {
+  padding-block: 14px;
+  font-size: 15px;
+  font-weight: 550;
+  color: var(--detail);
+}
+.app-nav nav a[aria-current],
+.app-nav nav a:hover {
+  color: var(--paper);
+}
+.app-nav nav a[aria-current] svg,
+.one-profile svg:first-child,
+.perps-summary h2 svg,
+.one-note svg {
+  color: var(--accent);
+}
+.account-links {
+  justify-self: end;
+}
+.one-profile {
+  font-weight: 500;
+  white-space: nowrap;
+}
+.one-profile svg:last-child {
+  color: var(--detail);
+  width: 14px;
+}
+.one-profile svg:first-child {
+  width: 21px;
+  height: 21px;
+}
+.one .one-input {
+  display: flex;
+  gap: 12px;
+  background: var(--field);
+  border: 1px solid #34393f;
+  padding: 10px 17px;
+  border-radius: 11px;
+  color: var(--detail);
+  font-size: 16px;
+  min-height: 80px;
+}
+.one .one-input:focus-within {
+  border-color: var(--accent);
+}
+.one .one-input input:not([type='checkbox'], [type='range']) {
+  min-height: 0;
+  min-width: 0;
+  flex: 1;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  border: 0;
+  background: none;
+  padding: 0;
+  outline: 0;
+}
+.one .one-input button.link {
+  color: var(--accent);
+  font-size: 15px;
+}
+.one .one-total,
+.one .margin-read strong {
+  display: block;
+  font: 600 clamp(30px, 3.12vw, 40px)/1.2 var(--font);
+  letter-spacing: -0.042em;
+  overflow-wrap: anywhere;
+}
+.one .one-close {
+  font-size: 24px;
+  line-height: 1;
+}
+.one.setup,
+.receipt-screen {
+  position: relative;
+  isolation: isolate;
+}
+.orbit {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+}
+.one.setup main.pv-page,
+.receipt-screen {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding-block: 70px;
+}
+.access-card,
+.one .receipt-card {
+  position: relative;
+  background: var(--plate);
+  border: 1px solid var(--edge);
+  width: min(100%, 484px);
+  padding: 68px 43px 34px;
+  border-radius: var(--radius);
+}
+.seat {
+  width: 112px;
+  height: 112px;
+  position: absolute;
+  top: -56px;
+  left: 50%;
+  transform: translateX(-50%);
+  object-fit: contain;
+  border-radius: 100%;
+  padding: 15px;
+  background: var(--ink);
+}
+/* Keep the account card just above the visual center, as in the desktop design. */
+.one.setup main.pv-page:has(.access-card) {
+  padding-block: 76px clamp(76px, 14.7dvh, 142px);
+}
+.one .setup-form h1 {
+  font-size: 33px;
+  line-height: 1.2;
+  letter-spacing: -0.042em;
+}
+.one .setup-form {
+  gap: 22px;
+}
+.one .setup-form.setup-saved {
+  gap: 38px;
+}
+.one .setup-form h1 + p {
+  margin-top: -10px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.one .setup-form .primary,
+.one .setup-form input:not([type='checkbox']) {
+  min-height: 54px;
+  font-size: 16px;
+}
+.one .setup-form .primary {
+  min-height: 52px;
+  border-radius: 13px;
+  transition:
+    background-color 140ms,
+    opacity 140ms;
+}
+.one .setup-form .primary:disabled {
+  opacity: 0.8;
+}
+.one .setup-form .pass-input input {
+  padding-right: 52px;
+  min-height: 55px;
+}
+.one .setup-form .pass-input input:focus-visible {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 3px #ff6a031a;
+}
+.one .setup-form input[type='file'] {
+  padding: 8px;
+  font-size: 14px;
+}
+.one .setup-form input::file-selector-button {
+  border: none;
+  border-radius: 7px;
+  padding: 10px 12px;
+  font: 550 14px var(--font);
+  background: var(--surface);
+}
+.pass-container {
+  position: relative;
+}
+.one .pass-toggle {
+  position: absolute;
+  bottom: 6px;
+  right: 5px;
+  width: 44px;
+  height: 44px;
+}
+.one .pass-toggle svg {
+  width: 20px;
+  height: 20px;
+}
+.one .setup-form .link {
+  font-size: 15px;
+  min-height: 30px;
+}
+.one .setup-form .primary + .link {
+  margin-block: -6px;
+}
+.setup-progress,
+.setup-progress span,
+.backup-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.setup-progress {
+  gap: 12px;
+  color: var(--detail);
+  font-size: 13px;
+  font-weight: 500;
+  justify-content: space-between;
+  margin-bottom: -8px;
+}
+.setup-progress span {
+  gap: 4px;
+}
+.setup-progress i {
+  height: 3px;
+  width: 22px;
+  background: #34393f;
+  border-radius: 2px;
+}
+.setup-progress i[data-done='true'] {
+  background: var(--accent);
+}
+.setup-form .setup-options summary {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  inset: 7px 7px auto auto;
+  height: 38px;
+  width: 38px;
+  border-radius: 8px;
+  list-style: none;
+}
+.setup-form .setup-options:not([open]) {
+  position: absolute;
+  inset: 0 0 auto auto;
+}
+.setup-form .setup-options summary::-webkit-details-marker {
+  display: none;
+}
+.one .setup-options[open] summary,
+.one .setup-options summary:hover {
+  background: var(--surface);
+  color: var(--paper);
+}
+.one .setup-options[open] {
+  border-top: 1px solid var(--edge);
+  margin-top: -12px;
+  padding-top: 6px;
+}
+.one .setup-form .setup-options .link {
+  margin: 10px auto 0;
+  font-size: 14px;
+}
+.one .setup-form .backup-links {
+  gap: 8px 24px;
+  flex-wrap: wrap;
+}
+.one .setup-form .backup-links .link {
+  font-size: 14px;
+}
+.one .setup-file {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--soft);
+  overflow-wrap: anywhere;
+}
+.setup-form .pv-check {
+  align-items: flex-start;
+}
+.one .one-board {
+  align-items: stretch;
+  row-gap: 18px;
+}
+.one-board .balance-card,
+.one-board .perps-summary {
+  display: flex;
+  flex-direction: column;
+  min-height: 320px;
+  padding: 22px var(--inset);
+  gap: 20px;
+}
+.balance-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+.balance-head > div {
+  min-width: 0;
+}
+.balance-label,
+.split-values span {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+.balance-label button,
+.market-status button {
+  display: inline-grid;
+  place-items: center;
+  min-height: 30px;
+  min-width: 30px;
+  margin: -3px -4px;
+  border-radius: 7px;
+}
+.balance-label button:enabled:hover,
+.market-status button:enabled:hover {
+  color: var(--paper);
+  background: var(--surface);
+}
+.split-values {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.split-values > div {
+  flex: 1;
+  min-width: 115px;
+}
+.split-values > div + div {
+  border-left: 1px solid var(--edge);
+  padding-left: 24px;
+}
+.one .split-values span {
+  font-size: 13px;
+}
+.split-values > div:first-child span {
+  color: var(--accent-hover);
+}
+.split-values b {
+  font-size: 18px;
+  letter-spacing: -0.035em;
+}
+.quick-links {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 19px;
+  margin: auto 0;
+  font-size: 14px;
+}
+.one .balance-card .one-actions,
+.one .perps-summary .one-actions {
+  margin-top: auto;
+}
+.market-status {
+  font-size: 13px;
+  color: var(--detail);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.market-status i {
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  border-radius: 50%;
+}
+.market-status i[data-active='true'] {
+  background: var(--green);
+  box-shadow: 0 0 0 4px #60deb51a;
+}
+.market-status time {
+  border-left: 1px solid var(--edge);
+  padding-left: 10px;
+}
+.margin-read {
+  color: var(--detail);
+  font-size: 15px;
+}
+.one .margin-read strong {
+  color: var(--paper);
+  font-size: 36px;
+}
+.one .wallet-line {
+  border-top: 1px solid var(--edge);
+  padding-top: 20px;
+  font-weight: 550;
+}
+.wallet-line > div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.wallet-line > div:last-child {
+  text-align: right;
+}
+.one .market-table,
+.one .recent {
+  min-height: 289px;
+  padding: 18px var(--inset) 14px;
+  display: flex;
+  flex-direction: column;
+}
+.one .market-table h2 {
+  gap: 18px;
+}
+.one :is(.market-table, .recent) .one-row a svg {
+  color: var(--accent);
+}
+.one .asset-row {
+  display: grid;
+  grid-template-columns: 1.17fr 1.06fr 1fr 1fr 1.12fr;
+  gap: 8px;
+  align-items: center;
+  color: var(--paper);
+  padding: 0;
+  flex: 1;
+  min-height: 46px;
+  font-weight: 500;
+}
+.one .asset-row + .asset-row,
+.event-row {
+  border-top: 1px solid var(--edge);
+}
+.one a.asset-row:hover,
+.one a.event-row:hover {
+  color: var(--paper);
+  background: var(--surface);
+}
+.asset-row > span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.asset-row > *:last-child {
+  text-align: center;
+}
+.one .asset-row.headings {
+  color: var(--detail);
+  font-weight: 400;
+  font-size: 13px;
+  min-height: 42px;
+  flex: 0;
+  margin-top: 6px;
+}
+.curve {
+  display: block;
+  width: 100%;
+  height: 28px;
+}
+.recent > .one-row {
+  padding-bottom: 16px;
+}
+.recent > p {
+  margin: auto;
+}
+.event-row,
+.setting {
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  white-space: normal;
+  padding: 14px 0;
+  font-weight: 550;
+  min-width: 0;
+}
+.recent .event-row {
+  flex: 1;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+}
+.event-icon,
+.permission-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  background: var(--surface);
+  border-radius: 9px;
+}
+.event-icon.pos {
+  background: #60deb514;
+}
+.one .event-row b {
+  font-size: 14px;
+  max-width: 165px;
+  overflow-wrap: anywhere;
+}
+.one .event-row small {
+  font-size: 12px;
+}

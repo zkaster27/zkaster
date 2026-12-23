@@ -1,0 +1,1079 @@
+.one .wallet-grid {
+  grid-template-rows: auto auto;
+  row-gap: 14px;
+}
+.wallet-grid > aside {
+  grid-column: 1;
+  grid-row: 1;
+}
+.one .wallet-grid > .pv-card {
+  grid-column: 2;
+  grid-row: 1/3;
+  min-height: 688px;
+  gap: 23px;
+}
+.wallet-grid > .one-tools {
+  grid-column: 1;
+  grid-row: 2;
+}
+.one .wallet-grid > aside > .recent {
+  min-height: 360px;
+  padding-block: 24px;
+}
+.one .wallet-grid > aside > .recent .event-row {
+  flex: none;
+  min-height: 100px;
+}
+.one .wallet-grid > aside > .recent .event-row span:nth-child(2) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 12%;
+}
+.one .projected {
+  min-height: 296px;
+  justify-content: space-between;
+  padding: 26px;
+  color: var(--detail);
+  font-size: 16px;
+}
+.projected .split-values {
+  margin-block: auto;
+}
+.one .projected b,
+.projected strong {
+  font-size: 26px;
+  color: var(--paper);
+}
+.projected small {
+  margin-top: 14px;
+}
+.one .account-tabs,
+.one .trade-inputs .switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--field);
+  border: 1px solid #34393f;
+  border-radius: 11px;
+  min-height: 48px;
+  padding: 4px;
+  gap: 4px;
+}
+.one .account-tabs a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 550;
+  color: var(--detail);
+  border-radius: 8px;
+}
+.one .account-tabs a[aria-current] {
+  background: var(--surface);
+  color: var(--paper);
+}
+.one .pv-card .pv-field {
+  gap: 11px;
+}
+.one .amount-preview {
+  gap: 17px;
+  color: var(--detail);
+}
+.amount-preview > div:first-child {
+  border-bottom: 1px solid var(--edge);
+  padding-bottom: 18px;
+}
+.one .amount-preview strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 30px;
+  color: var(--paper);
+}
+.one .amount-preview b {
+  color: var(--paper);
+}
+.one .amount-preview p {
+  border-top: 1px solid var(--edge);
+  padding-top: 19px;
+}
+.one .account-form > .pv-card > button.primary {
+  margin-top: auto;
+}
+.one .account-form .payment-qr {
+  display: block;
+  align-self: center;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.one .account-form .pv-stack:has(> .payment-qr) {
+  text-align: center;
+  gap: 14px;
+}
+.account-options {
+  margin-top: 12px;
+}
+.one .one-tools > summary {
+  font-size: 13px;
+}
+.one .deposit-setup {
+  width: min(100%, 484px);
+  display: flex;
+  gap: 14px;
+  flex-direction: column-reverse;
+}
+.one .pv-card .pv-total {
+  font-size: 30px;
+  overflow-wrap: anywhere;
+}
+.one .pv-card .pv-success {
+  display: grid;
+  gap: 10px;
+  color: var(--green);
+}
+.one .pv-row {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.one .pv-card .pv-details {
+  background: var(--field);
+  border-color: var(--edge);
+}
+.one :is(.ledger, .activity-detail, .setting-panel, .one-settings > section) {
+  min-height: 688px;
+}
+.one .setting-panel {
+  position: relative;
+  gap: 23px;
+}
+.one .setting-panel > .one-close {
+  position: absolute;
+  top: 18px;
+  right: 17px;
+}
+.one .setting-panel h2,
+.activity-detail h2 {
+  font-size: 24px;
+  padding-right: 30px;
+}
+.one .setting-panel code {
+  margin-top: 8px;
+  flex: 1;
+}
+.one .one-settings > section > p {
+  margin-top: 14px;
+}
+.setting-list {
+  margin-top: 24px;
+  border-top: 1px solid var(--edge);
+}
+.one .setting {
+  padding: 25px 16px;
+  min-height: 109px;
+  border-radius: 0;
+  border: 0;
+  border-bottom: 1px solid var(--edge);
+  font-size: 17px;
+  gap: 16px;
+}
+.setting b {
+  font-size: 14px;
+}
+.one .setting small {
+  font-size: 14px;
+}
+.one .setting .event-icon,
+.one .activity-grid .event-icon,
+.permission-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+.one .setting:first-child .event-icon {
+  color: var(--green);
+  background: #60deb515;
+}
+.one .setting[aria-pressed='true'],
+.one button.event-row[aria-pressed='true'],
+.one .setting:hover,
+.one button.event-row:hover {
+  background: var(--surface);
+  border-radius: 9px;
+}
+.one .setting[aria-pressed='true'] :is(b, svg),
+.permission-icon,
+button.event-row[aria-pressed='true'] > svg {
+  color: var(--accent);
+}
+.one .setting[aria-pressed='true'] .event-icon,
+.permission-icon {
+  background: #ff6a0317;
+}
+.one .setting-panel > .permission-icon {
+  margin-top: 36px;
+}
+.one .device-item {
+  background: var(--field);
+  padding: 20px;
+  border-radius: 10px;
+}
+.one .one-filters {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: clamp(16px, 3vw, 48px);
+  border-bottom: 1px solid var(--edge);
+}
+.one .one-filters button {
+  padding: 14px 0;
+  border-radius: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.one .one-filters button[aria-pressed='true'] {
+  color: var(--paper);
+  border-color: var(--accent);
+}
+.one .ledger .one-filters {
+  margin: 15px 0 12px;
+}
+.one .ledger .event-row {
+  padding: 15px 12px;
+  font-size: 15px;
+  min-height: 76px;
+}
+.one .activity-detail .one-total {
+  font-size: 35px;
+}
+.activity-detail .event-icon {
+  color: var(--accent);
+  margin-top: 14px;
+}
+.one .activity-detail > p {
+  margin-top: auto;
+}
+.receipt-screen {
+  min-height: calc(100dvh - 104px);
+  margin-inline: calc(-1 * var(--gutter));
+}
+.one .receipt-card {
+  width: min(90%, 524px);
+  padding: 30px;
+  gap: 26px;
+}
+.receipt-slip {
+  margin-top: 38px;
+  position: relative;
+  border-radius: 12px;
+  background: var(--ink);
+  padding: 60px 24px 22px;
+  text-align: center;
+  color: var(--detail);
+}
+.receipt-slip .seat {
+  width: 80px;
+  height: 80px;
+  top: -40px;
+  padding: 10px;
+  background: var(--plate);
+}
+.receipt-slip strong {
+  color: var(--paper);
+  margin: 10px 0 24px;
+}
+.receipt-slip > div {
+  border-top: 1px dashed #41454d;
+  padding-top: 16px;
+  text-align: left;
+}
+.one .receipt-slip code {
+  margin-top: 12px;
+}
+.one .one-market {
+  grid-template-columns: minmax(0, 1fr) clamp(360px, 30.47vw, 420px);
+}
+.one-terminal {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+.one .terminal-chart {
+  padding: 0 18px 16px;
+  min-height: 498px;
+  display: flex;
+  flex-direction: column;
+}
+.market-stats,
+.chart-controls,
+.size-scale {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.market-stats {
+  justify-content: space-between;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--edge);
+  font-size: 13px;
+  color: var(--detail);
+}
+.market-stats > div {
+  white-space: nowrap;
+}
+.market-stats b {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--paper);
+}
+.one .market-stats .pair {
+  display: flex;
+  position: relative;
+  align-items: center;
+  gap: 8px;
+  font: 600 18px/1.4 var(--font);
+  color: var(--paper);
+  padding: 0;
+  background: none;
+  border: 0;
+}
+.one .pair select {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  min-height: 0;
+  cursor: pointer;
+}
+.chart-controls {
+  gap: 5px;
+  padding: 10px 0;
+  margin-bottom: 8px;
+}
+.chart-controls button {
+  padding: 6px 9px;
+  border: 0;
+  border-radius: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.chart-controls button[aria-pressed='true'] {
+  color: var(--accent-hover);
+  background: #ff6a031a;
+}
+.chart-controls button.icon:first-of-type,
+.chart-controls button:not(.icon) + .icon {
+  margin-left: auto;
+}
+.one .terminal-chart .chart,
+.empty-chart {
+  flex: 1;
+  min-height: 320px;
+}
+.one .terminal-chart.expanded-chart .chart,
+.expanded-chart .empty-chart {
+  min-height: 65dvh;
+}
+
+.one .terminal-chart .mark span {
+  color: var(--ink);
+}
+.empty-chart {
+  display: grid;
+  place-content: center;
+  gap: 14px;
+  text-align: center;
+  color: var(--detail);
+}
+.one .one-ledger {
+  background: var(--plate);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius);
+  padding: 0 20px 16px;
+  min-height: 172px;
+  overflow: auto;
+}
+.one .one-ledger:empty {
+  display: none;
+}
+.one-ledger .ta-list h3 {
+  display: none;
+}
+.one .one-ledger .ta-list > p {
+  text-align: center;
+  padding: 26px;
+  color: var(--muted);
+}
+.one .one-market .account-form > .one-card,
+.one #trade {
+  min-height: 688px;
+  padding: 24px;
+  gap: 17px;
+}
+.one #trade .trade-inputs {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.one #trade .trade-inputs > * {
+  grid-column: 1;
+}
+.one #trade .trade-inputs .switch button {
+  border-radius: 8px;
+  font-size: 14px;
+}
+.one #trade .trade-inputs .switch button.selected:first-child {
+  background: var(--green);
+  color: var(--ink);
+}
+.one #trade .trade-inputs .switch button.selected:last-child {
+  background: var(--red);
+  color: var(--ink);
+}
+.one #trade .leverage-label {
+  order: 1;
+  text-transform: capitalize;
+}
+.one #trade .switch {
+  background: var(--field);
+}
+.one #trade .order-entry .line > .switch button.selected {
+  background: none;
+  color: var(--paper);
+}
+.one .permissions,
+.one .order-estimate,
+.one .one-tracker {
+  display: grid;
+  gap: 12px;
+}
+.one .permissions span {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.permissions svg,
+.one-tracker svg {
+  color: var(--green);
+}
+.permissions span:last-child svg {
+  color: var(--red);
+}
+.one-tracker progress {
+  width: 100%;
+  accent-color: var(--green);
+}
+.order-estimate {
+  color: var(--detail);
+}
+.order-estimate b {
+  color: var(--paper);
+}
+.size-scale {
+  justify-content: space-between;
+  gap: 4px;
+}
+.size-scale button {
+  color: var(--detail);
+  font-size: 12px;
+  border-top: 2px solid var(--edge);
+  border-radius: 0;
+  padding: 6px 0;
+  flex: 1;
+}
+.size-scale button:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .one .one-card,
+  .one .access-card,
+  .one .wallet-grid > .pv-card {
+    animation: appear 0.14s ease-out;
+  }
+  @keyframes appear {
+    from {
+      opacity: 0.5;
+      transform: translateY(3px);
+    }
+  }
+}
+@media (max-width: 1120px) {
+  .one.stealth-site {
+    --inset: 19px;
+    --gutter: 22px;
+    --card-gap: 15px;
+  }
+  .one .app-nav nav {
+    gap: 20px;
+  }
+  .one .split-values > div {
+    min-width: 90px;
+  }
+  .one .split-values > div + div {
+    padding-left: 13px;
+  }
+  .one .one-board .split-values {
+    gap: 9px;
+  }
+  .one .one-board .split-values b {
+    font-size: 16px;
+  }
+  .one .asset-row {
+    grid-template-columns: 1.15fr 1fr 1fr 1fr;
+  }
+  .one .asset-row > *:last-child {
+    display: none;
+  }
+  .one .wallet-grid > aside > .recent .event-row span:nth-child(2) {
+    display: block;
+    padding-right: 0;
+  }
+  .quick-links {
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+  }
+  .market-stats {
+    flex-wrap: wrap;
+  }
+  .one .market-stats > .pair {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  .one .one-total {
+    font-size: 30px;
+  }
+}
+@media (max-width: 920px) {
+  .one .app-nav {
+    grid-template-columns: auto 1fr auto;
+  }
+  .app-nav nav {
+    justify-self: center;
+  }
+  .one .app-nav nav a {
+    font-size: 14px;
+    gap: 5px;
+  }
+  .one :is(.one-grid, .wallet-grid, .one-market) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .one .wallet-grid > .pv-card {
+    grid-row: 1;
+    grid-column: 1;
+    min-height: auto;
+  }
+  .wallet-grid > aside {
+    grid-row: 2;
+  }
+  .wallet-grid > .one-tools {
+    grid-row: 3;
+  }
+  .one .wallet-grid > aside > .recent {
+    min-height: 200px;
+  }
+  .one .wallet-grid > aside > .recent .event-row {
+    min-height: 74px;
+  }
+  .one .one-market .account-form > .one-card,
+  .one #trade,
+  .one :is(.ledger, .activity-detail, .setting-panel, .one-settings > section) {
+    min-height: auto;
+  }
+  .one .one-market > .account-form {
+    grid-row: 1;
+  }
+  .one .one-board .one-card {
+    min-height: auto;
+  }
+  .one .one-settings .setting {
+    min-height: 84px;
+    padding: 14px 10px;
+  }
+  .one .one-ledger {
+    min-height: 140px;
+  }
+  .one .one-terminal {
+    gap: 15px;
+  }
+  .one .one-market .live-market {
+    position: static;
+  }
+  .one .one-market .terminal-chart {
+    min-height: 390px;
+  }
+  .one .terminal-chart .chart,
+  .empty-chart {
+    min-height: 265px;
+  }
+  .one .one-board .balance-card,
+  .one .one-board .perps-summary {
+    min-height: 286px;
+  }
+  .one .asset-row {
+    grid-template-columns: 1.17fr 1.06fr 1fr 1fr 1fr;
+  }
+  .one .asset-row > *:last-child {
+    display: block;
+  }
+}
+@media (max-width: 780px) {
+  .one .app-nav {
+    height: auto;
+    padding-block: 15px;
+    grid-template-columns: auto 1fr;
+    gap: 9px;
+  }
+  .app-nav nav {
+    grid-column: 1/-1;
+    grid-row: 2;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .one .app-nav nav a {
+    flex-direction: column;
+    font-size: 12px;
+    gap: 5px;
+    padding: 6px 0;
+  }
+  .one .app-nav nav {
+    gap: 6px;
+    max-width: 500px;
+  }
+  .one .one-board .balance-card,
+  .one .one-board .perps-summary {
+    min-height: 0;
+  }
+
+  .one .asset-row {
+    grid-template-columns: 1.25fr 1.1fr 1fr 1fr;
+  }
+  .one .asset-row > *:nth-child(4) {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+  .one.stealth-site {
+    --inset: 16px;
+    --gutter: 14px;
+    --card-gap: 14px;
+  }
+  .one .one-stack {
+    gap: 16px;
+  }
+  .one .one-total,
+  .one .margin-read strong {
+    font-size: 29px;
+  }
+  .one .setup-form h1 {
+    font-size: clamp(23px, 6.9vw, 29px);
+  }
+  .one .setup-form h1 + p {
+    margin-top: -5px;
+  }
+  .one.setup main.pv-page:has(.access-card) {
+    padding-block: 64px;
+  }
+  .one .access-card {
+    padding: 56px 22px 24px;
+    min-width: 0;
+  }
+  .one .seat {
+    height: 86px;
+    width: 86px;
+    top: -43px;
+    padding: 11px;
+  }
+  .one .setup-form.setup-saved {
+    gap: 24px;
+  }
+  .one .market-table,
+  .one .recent {
+    padding: 16px;
+  }
+  .one .market-table h2 {
+    font-size: 17px;
+    gap: 10px;
+  }
+  .one .market-table .one-row > a,
+  .one .market-status {
+    font-size: 12px;
+  }
+  .one .asset-row {
+    grid-template-columns: 1.15fr 1fr 0.85fr;
+    font-size: 13px;
+  }
+  .one .asset-row > *:last-child {
+    display: none;
+  }
+  .one .asset-row > *:nth-child(3) {
+    text-align: right;
+  }
+  .one .asset-row.headings {
+    font-size: 11px;
+  }
+  .one .asset-row > span:first-child {
+    gap: 5px;
+  }
+  .one .asset-row img {
+    width: 19px;
+    height: 19px;
+  }
+  .one .balance-head {
+    display: grid;
+  }
+  .one .balance-card .one-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 9px;
+  }
+  .one .wallet-grid > .pv-card {
+    gap: 18px;
+  }
+  .one .projected {
+    min-height: 0;
+    padding: 18px;
+  }
+  .one .projected b {
+    font-size: 19px;
+  }
+  .one :is(.one-input input:not([type='checkbox'], [type='range']), .amount-preview strong) {
+    font-size: 25px;
+  }
+  .one .one-input {
+    min-height: 64px;
+  }
+  .one .setting-list .setting {
+    font-size: 14px;
+    gap: 9px;
+    padding: 15px 0;
+  }
+  .one .setting small,
+  .one .setting b {
+    font-size: 12px;
+  }
+  .one .setting .event-icon {
+    width: 32px;
+    height: 32px;
+  }
+  .one .one-settings h1,
+  .one .ledger h1 {
+    font-size: 22px;
+  }
+  .one .setting-panel > .permission-icon {
+    margin-top: 0;
+  }
+  .one .one-filters {
+    column-gap: 14px;
+  }
+  .one .one-filters button {
+    font-size: 12px;
+  }
+  .one .event-row {
+    font-size: 13px;
+    gap: 7px;
+    padding-inline: 0;
+  }
+  .one .event-row b {
+    max-width: 104px;
+    font-size: 12px;
+  }
+  .one .one-market .terminal-chart {
+    padding: 0 10px 12px;
+    min-height: 0;
+  }
+  .one .terminal-chart .chart,
+  .empty-chart {
+    min-height: 196px;
+  }
+  .one .market-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    font-size: 12px;
+  }
+  .one .market-stats > .pair {
+    grid-column: 1/-1;
+  }
+  .one .chart-controls {
+    gap: 0;
+    flex-wrap: wrap;
+    margin: 0;
+  }
+  .one .chart-controls button {
+    padding-inline: 6px;
+    font-size: 12px;
+  }
+
+  .one .chart .times {
+    font-size: 10px;
+  }
+  .one .one-market #trade,
+  .one .one-market .account-form > .one-card {
+    padding: 16px;
+  }
+  .one .one-ledger {
+    padding: 0 12px 12px;
+  }
+}
+.one .one-ledger {
+  position: relative;
+  margin-top: 0;
+  gap: 0;
+  display: flex;
+  flex-direction: column;
+}
+.one .one-ledger .ta-list {
+  padding: 0;
+  border: 0;
+}
+.one .one-ledger .ta-margin {
+  background: none;
+  border-radius: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 0;
+  border-top: 1px solid var(--edge);
+  padding: 12px 0 0;
+}
+.one .one-ledger .ta-margin dd {
+  margin: 3px 0 0;
+  font-size: 14px;
+}
+.one .one-ledger .perps-links {
+  position: absolute;
+  top: 14px;
+  right: 20px;
+  display: flex;
+  gap: 22px;
+  font-size: 13px;
+}
+.perps-links svg {
+  color: var(--accent);
+}
+.one .one-market #trade {
+  gap: 13px;
+  min-height: 688px;
+}
+.one #trade .order-entry {
+  border: 0;
+  padding: 0;
+  gap: 12px;
+}
+.one #trade .ta-sync {
+  font-size: 13px;
+  order: 3;
+  border-top: 1px solid var(--edge);
+  padding-top: 12px;
+  margin-top: auto;
+}
+.one #trade:has(form) .ta-sync {
+  order: 0;
+  margin-top: 0;
+  border: 0;
+  padding: 0 0 12px;
+  border-bottom: 1px solid var(--edge);
+}
+.one #trade:has(form) .ta-sync small {
+  color: var(--green);
+}
+.one #trade .order-entry h2 {
+  font-size: 24px;
+}
+.one #trade .order-entry .qty-input,
+.one #trade .order-entry .trade-duration {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+.one #trade .order-entry .qty-input {
+  border-radius: 10px;
+  border: 1px solid #34393f;
+  background: var(--field);
+  padding: 0 14px;
+  min-height: 52px;
+}
+.one #trade .order-entry .qty-input:focus-within {
+  border-color: var(--accent);
+}
+.one #trade .order-entry .qty-input input {
+  outline: none;
+  min-height: 42px;
+  background: transparent;
+  border: none;
+  text-align: right;
+  margin: 0;
+  max-width: 54%;
+  padding: 0;
+}
+.one #trade .order-entry .trade-duration {
+  width: 100%;
+  order: 3;
+}
+.one #trade .trade-duration select {
+  max-width: 61%;
+  min-height: 38px;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+.one #trade .mode-row {
+  gap: 10px;
+  align-items: center;
+}
+.one #trade .mode-row .switch {
+  border: none;
+  background: none;
+  padding: 0;
+  gap: 14px;
+}
+.one #trade .mode-row .switch button {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 7px 0;
+  border-bottom: 2px solid transparent;
+  font-weight: 500;
+}
+.one #trade .mode-row .switch button.selected {
+  border-bottom-color: var(--accent);
+}
+.one #trade .trade-inputs {
+  gap: 11px;
+}
+.one #trade .order-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+.one #trade .trade-leverage {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.one #trade .order-hint {
+  font-size: 13px;
+  order: 2;
+}
+.one #trade .order-estimate {
+  padding-top: 12px;
+  border-top: 1px solid var(--edge);
+  gap: 9px;
+}
+.one .terminal-chart .chart,
+.one .terminal-chart .empty-chart {
+  margin-top: 6px;
+}
+.one .terminal-chart .plot {
+  margin-right: 68px;
+}
+.one .balance-head .split-values > div {
+  flex: auto;
+}
+.one .balance-head .split-values b {
+  display: block;
+}
+.one .wallet-grid .pv-card textarea {
+  white-space: pre;
+  overflow-wrap: normal;
+  resize: vertical;
+  overflow: auto;
+}
+.one .recent .event-row {
+  max-height: 75px;
+}
+.one .wallet-grid > aside > .recent .event-row {
+  min-height: 94px;
+}
+
+@media (max-width: 1100px) {
+  .one .one-ledger .perps-links {
+    position: static;
+    order: -1;
+    justify-content: flex-end;
+    padding-top: 14px;
+  }
+  .one .one-ledger .ta-margin {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 920px) {
+  .one .one-market #trade {
+    min-height: 0;
+  }
+  .one .wallet-grid > aside > .recent .event-row {
+    min-height: 76px;
+  }
+  .one .one-terminal:has(.perps-links) {
+    display: contents;
+  }
+  .one .one-market:has(.perps-links) .one-ledger {
+    grid-row: 3;
+  }
+}
+@media (max-width: 600px) {
+  .one .balance-head .split-values > div {
+    flex: 1;
+  }
+  .one .one-market .terminal-chart .plot {
+    margin-right: 60px;
+  }
+  .one .one-market .one-ledger {
+    padding: 0 12px 12px;
+  }
+  .one .one-market #trade {
+    padding: 16px;
+  }
+}
+.one #trade .size-toggle {
+  font-size: 12px;
+  justify-self: end;
+  color: var(--detail);
+}
+
+/* Preserve the loaded card geometry while route code and balances arrive. */
+.one .route-wait > .one-card {
+  background-image: linear-gradient(var(--edge) 0 0), linear-gradient(var(--edge) 0 0);
+  background-repeat: no-repeat;
+  background-position:
+    var(--inset) 24px,
+    var(--inset) 58px;
+  background-size:
+    24% 12px,
+    48% 18px;
+  min-height: 286px;
+}
+.one .route-wait .terminal-chart {
+  min-height: 498px;
+}
+.one .total-block {
+  position: relative;
+}
+.one .total-block > small[role='status'] {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  white-space: nowrap;
+  font-size: 12px;
+  line-height: 1.3;
+}
+.one .wallet-line > div:last-child small {
+  min-height: 1.4em;
+}
+.one .market-status time,
+.one .market-stats b,
+.one .asset-row > span:not(:first-child) {
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 920px) {
+  .one .route-wait .terminal-chart {
+    min-height: 390px;
+  }
+}

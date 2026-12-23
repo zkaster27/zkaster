@@ -1,0 +1,154 @@
+.hero.live-balance h2 {
+  color: #e2dfe0;
+  gap: 9px;
+  min-height: 27px;
+}
+.hero.live-balance h2 .icon {
+  color: #d1cfd0;
+  padding: 5px;
+}
+.hero.live-balance h2 .icon + .icon {
+  margin-left: -7px;
+}
+.hero.live-balance .live-headline {
+  font-size: clamp(35px, 4.1vw, 56px);
+  letter-spacing: -0.045em;
+}
+
+.live-balance .live-estimate {
+  display: flex;
+  gap: 8px 14px;
+  align-items: center;
+  flex-wrap: wrap;
+  color: #cfcbcd;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.live-estimate strong {
+  font-size: 15px;
+  color: #fcfcfc;
+}
+.live-estimate .link {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.hero.live-balance .live-amount {
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.hero.live-balance .live-amount span {
+  font-size: max(12px, 0.56em);
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  color: #d7d3d4;
+}
+.hero.live-balance .live-amount[data-digits='medium'] {
+  font-size: clamp(28px, 4vw, 51px);
+}
+.hero.live-balance .live-amount[data-digits='long'] {
+  font-size: clamp(21px, 3.2vw, 44px);
+}
+.live-balance .actions {
+  flex-wrap: wrap;
+  margin-top: 26px;
+}
+.live-balance .actions .btn,
+.live-balance .actions > button {
+  min-height: 43px;
+  border-radius: 10px;
+  gap: 9px;
+  padding-inline: 17px;
+  font-size: 14px;
+}
+.live-balance .actions .btn:not(.primary) {
+  background: #242427e6;
+  border-color: #ffffff18;
+}
+.live-balance .actions .btn:not(.primary):hover {
+  background: #343438;
+}
+.live-balance .actions .live-wallet-id {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+  font-size: 13px;
+  gap: 3px;
+  padding-left: 5px;
+  color: #e9e5e4;
+}
+.live-balance .actions .live-wallet-id .icon {
+  color: inherit;
+  min-height: initial;
+  flex: none;
+  padding: 6px;
+  background: none;
+  border: none;
+}
+.live-balance .actions .live-wallet-id .icon:hover {
+  background: #ffffff17;
+}
+.live-receive code {
+  display: block;
+  text-align: center;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+  font-size: 14px;
+  user-select: all;
+}
+.live-receive button {
+  margin-top: 20px;
+}
+.live-receive p {
+  color: #e6e1e0;
+}
+@media (max-width: 800px) {
+  .live-balance:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg, #0d0c0d66, #0d0c0d61 66%, transparent);
+  }
+  .live-balance .total,
+  .live-balance .live-estimate {
+    text-shadow: 0 1px 4px #09090add;
+  }
+}
+@media (max-width: 540px) {
+  .hero.live-balance .live-headline {
+    font-size: clamp(26px, 7.25vw, 35px);
+    margin: 9px 0;
+  }
+
+  .hero.live-balance .live-amount[data-digits='medium'] {
+    font-size: clamp(21px, 6.2vw, 31px);
+  }
+  .hero.live-balance .live-amount[data-digits='long'] {
+    font-size: clamp(17px, 4.8vw, 25px);
+  }
+  .live-balance .actions {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 8px;
+    margin-top: 24px;
+  }
+  .live-balance .actions .btn,
+  .live-balance .actions > button {
+    padding-inline: 7px;
+    flex-direction: row;
+    gap: 5px;
+    font-size: 13px;
+  }
+  .live-balance .actions .live-wallet-id {
+    grid-column: 1/-1;
+    justify-self: center;
+  }
+}
+@media (max-width: 360px) {
+  .live-balance .actions .btn,
+  .live-balance .actions > button {
+    padding-inline: 5px;
+    font-size: 12px;
+  }
+}

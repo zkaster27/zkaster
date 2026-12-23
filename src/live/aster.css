@@ -1,0 +1,62 @@
+.aster-page {
+  max-width: 560px;
+  margin: 32px auto;
+}
+.aster-page .one-stack,
+.aster-fund {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.aster-fund,
+.aster-page .panel {
+  padding: 24px;
+  min-width: 0;
+}
+.aster-fund code,
+.aster-trade code {
+  display: block;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  margin-top: 6px;
+}
+.aster-fund p,
+.aster-trade p {
+  line-height: 1.55;
+  margin: 0;
+}
+.aster-fund input {
+  width: 100%;
+  margin-top: 6px;
+}
+.aster-page .aster-fund {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+.aster-trade {
+  display: grid;
+  gap: 15px;
+}
+
+.aster-fund select {
+  width: 100%;
+  color: inherit;
+  background: #141619;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+}
+.deposit-details {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.deposit-details code {
+  display: block;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  margin: 6px 0;
+}
+.deposit-details summary,
+.aster-fund summary {
+  cursor: pointer;
+}

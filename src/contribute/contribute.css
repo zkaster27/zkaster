@@ -1,0 +1,93 @@
+.ceremony {
+  width: min(100% - 32px, 470px);
+  margin: auto;
+  padding: clamp(20px, 5vh, 56px) 0;
+}
+.ceremony header,
+.ceremony-state,
+.ceremony-mark {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.ceremony header {
+  font-weight: 700;
+  letter-spacing: -1px;
+  font-size: 24px;
+  margin: 0 0 25px 4px;
+}
+.ceremony section {
+  display: grid;
+  gap: 17px;
+  padding: clamp(18px, 5vw, 31px);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: radial-gradient(ellipse at 96% 0%, #381e16, transparent 45%), #111214;
+}
+.ceremony-mark {
+  height: 58px;
+  width: 58px;
+  justify-content: center;
+  color: var(--accent);
+  background: #ff800015;
+  border: 1px solid #ff800033;
+  border-radius: 17px;
+}
+.ceremony section h1 {
+  font-size: clamp(26px, 6vw, 34px);
+  line-height: 1.07;
+  letter-spacing: -0.045em;
+}
+.ceremony section p {
+  font-size: 15px;
+  line-height: 1.55;
+  color: #c1c1c5;
+}
+.ceremony-state {
+  font-size: 14px;
+  font-weight: 530;
+  border-block: 1px solid var(--line);
+  padding-block: 18px;
+}
+.ceremony-state svg {
+  color: var(--accent);
+}
+.ceremony small,
+.ceremony summary,
+.ceremony footer {
+  line-height: 1.5;
+  font-size: 13px;
+  color: #aaaab3;
+}
+.ceremony summary {
+  cursor: pointer;
+}
+.ceremony code {
+  display: block;
+  overflow-wrap: anywhere;
+  min-width: 0;
+  font: 12px/1.6 monospace;
+  color: #ccc;
+}
+.ceremony details {
+  min-width: 0;
+}
+.ceremony details code {
+  margin-top: 10px;
+}
+.ceremony footer {
+  margin: 19px 7px;
+}
+.ceremony button,
+.ceremony a.btn {
+  min-height: 52px;
+  width: 100%;
+  font-size: 16px;
+}
+.ceremony a.btn.primary {
+  background: var(--accent);
+  color: var(--ink);
+}
+.ceremony section {
+  grid-template-columns: minmax(0, 1fr);
+}

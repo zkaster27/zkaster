@@ -1,0 +1,13 @@
+{
+  "name": "bnb-local-spend-circuit",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "setup": "node ../scripts/zk-setup.mjs"
+  },
+  "devDependencies": {
+    "circom2": "0.2.23",
+    "circomlib": "2.0.5",
+    "snarkjs": "0.8.0"
+  }
+}

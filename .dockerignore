@@ -1,0 +1,15 @@
+.git/
+node_modules/
+dist/
+output/
+.playwright-cli/
+.env*
+.DS_Store
+coverage/
+docs/
+tests/
+contracts/
+circuits/
+scripts/
+README.md
+/*.md

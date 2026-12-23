@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#ff6a00" />
+    <meta
+      name="description"
+      content="Check BNB balances on BNB Smart Chain and fund Aster perps."
+    />
+    <link rel="preload" href="/node_modules/@fontsource-variable/martian-mono/files/martian-mono-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="/src/landing/blindside.svg" />
+    <title>Blindside · They never see you coming</title>
+  </head>
+  <body>
+    <canvas id="gl" aria-hidden="true"></canvas>
+
+    <header class="nav" data-theme="dark">
+      <a class="brand" href="#top" aria-label="Blindside home">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="36" fill="none" stroke="currentColor" stroke-width="8" />
+          <path d="M50 14a36 36 0 0 0 0 72z" fill="currentColor" />
+          <circle class="pupil" cx="66" cy="50" r="7" />
+        </svg>
+        <span class="wm"><span>blind</span>side</span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#sides">Two sides</a>
+        <a href="#moves">How it works</a>
+        <a href="#perps">Perps</a>
+        <a href="#keys">Your keys</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-x" href="https://x.com/blindsidetools" target="_blank" rel="noopener noreferrer" aria-label="Blindside on X">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.847h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932zm-1.29 19.492h2.039L6.486 3.24H4.298z" />
+          </svg>
+        </a>
+        <a class="btn" href="/app">Open app</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="top" data-theme="dark" data-bg="carbon">
+        <div class="wrap hero-grid">
+          <h1 class="display">
+            <span class="line"><span>they never</span></span>
+            <span class="line"><span>see you</span></span>
+            <span class="line"><span>coming.</span></span>
+          </h1>
+          <div class="coin-anchor hero-coin" data-coin data-yaw="-0.6" data-pitch="-0.16"></div>
+          <div class="hero-copy">
+            <p class="lede">
+              Blindside connects your BNB Smart Chain wallet to Aster. Check your BNB balance and
+              fund your perps account directly with BNB.
+            </p>
+            <div class="cta">
+              <a class="btn big" href="/app">Open the app</a>
+              <a class="text-link" href="#moves">See how it works</a>
+            </div>
+          </div>
+        </div>
+        <p class="hero-foot wrap">Private payments are coming to BNB Smart Chain. Current transfers are public.</p>
+      </section>
+
+      <section class="sides" id="sides" data-theme="light" data-bg="orange">
+        <div class="wrap">
+          <div class="sides-head">
+            <h2 class="display">every payment has two sides.</h2>
+            <div class="coin-anchor sides-coin" data-coin data-yaw="1.15" data-pitch="0.1"></div>
+          </div>
+          <div class="ledger" data-ledger>
+            <div class="ledger-row ledger-top">
+              <span></span>
+              <span>Public side</span>
+              <span>Blind side</span>
+            </div>
+            <div class="ledger-row">
+              <span>From</span>
+              <span>0x51d0…77be</span>
+              <span class="redact"><i>0x51d0…77be</i></span>
+            </div>
+            <div class="ledger-row">
+              <span>To</span>
+              <span>0x7e21…09c4</span>
+              <span class="redact"><i>0x7e21…09c4</i></span>
+            </div>
+            <div class="ledger-row">
+              <span>Amount</span>
+              <span>15.00 BNB</span>
+              <span class="redact"><i>15.00 BNB</i></span>
+            </div>
+            <div class="ledger-row">
+              <span>On chain</span>
+              <span>All of the above</span>
+              <span class="proof">A proof that the payment is valid</span>
+            </div>
+          </div>
+          <p class="note">
+            A normal transfer publishes who paid whom and how much. A payment from your private balance publishes
+            a proof instead. Example values.
+          </p>
+        </div>
+      </section>
+
+      <section class="moves" id="moves" data-theme="dark" data-bg="carbon">
+        <div class="wrap moves-grid">
+          <div class="moves-stick">
+            <div class="coin-anchor moves-coin" data-coin data-yaw="-0.35" data-pitch="-0.1" data-spin="1"></div>
+            <p class="stick-cap">Four moves from one private balance.</p>
+          </div>
+          <div class="moves-list">
+            <article class="move">
+              <svg class="lane" viewBox="0 0 320 120" aria-hidden="true">
+                <line class="blind-line" x1="0" y1="60" x2="320" y2="60" />
+                <text class="lbl" x="0" y="50">public</text>
+                <text class="lbl" x="0" y="78">private</text>
+                <circle class="dot pub" cx="90" cy="26" r="9" />
+                <path class="path" d="M90 38 V86" />
+                <path class="tip" d="M83 80 L90 90 L97 80" />
+                <circle class="dot priv" cx="90" cy="100" r="9" />
+              </svg>
+              <h3 class="display">shield</h3>
+              <p>
+                Move BNB or a listed token into your private balance. The deposit amount and the wallet it came
+                from are public.
+              </p>
+            </article>
+            <article class="move">
+              <svg class="lane" viewBox="0 0 320 120" aria-hidden="true">
+                <line class="blind-line" x1="0" y1="60" x2="320" y2="60" />
+                <text class="lbl" x="0" y="50">public</text>
+                <text class="lbl" x="0" y="78">private</text>
+                <circle class="dot priv" cx="70" cy="94" r="9" />
+                <path class="path" d="M84 94 H236" />
+                <path class="tip" d="M230 87 L240 94 L230 101" />
+                <circle class="dot priv" cx="254" cy="94" r="9" />
+              </svg>
+              <h3 class="display">send</h3>
+              <p>
+                Pay a private address, a registered wallet or a payment link. You can share a receipt that shows
+                the recipient and the amount.
+              </p>
+            </article>
+            <article class="move">
+              <svg class="lane" viewBox="0 0 320 120" aria-hidden="true">
+                <line class="blind-line" x1="0" y1="60" x2="320" y2="60" />
+                <text class="lbl" x="0" y="50">public</text>
+                <text class="lbl" x="0" y="78">private</text>
+                <rect class="link-box" x="216" y="80" width="30" height="30" />
+                <path class="path" d="M70 94 H200" />
+                <path class="tip" d="M194 87 L204 94 L194 101" />
+                <circle class="dot priv" cx="56" cy="94" r="9" />
+              </svg>
+              <h3 class="display">receive</h3>
+              <p>
+                Create a private address or a payment link for a specific asset. You can include an amount.
+              </p>
+            </article>
+            <article class="move">
+              <svg class="lane" viewBox="0 0 320 120" aria-hidden="true">
+                <line class="blind-line" x1="0" y1="60" x2="320" y2="60" />
+                <text class="lbl" x="0" y="50">public</text>
+                <text class="lbl" x="0" y="78">private</text>
+                <circle class="dot priv" cx="230" cy="100" r="9" />
+                <path class="path" d="M230 88 V36" />
+                <path class="tip" d="M223 42 L230 32 L237 42" />
+                <circle class="dot pub" cx="230" cy="22" r="9" />
+              </svg>
+              <h3 class="display">withdraw</h3>
+              <p>
+                Move private funds to any public wallet. You see the exit fee and what the recipient gets before
+                you confirm.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="perps" id="perps" data-theme="dark" data-bg="carbon">
+        <div class="wrap perps-grid">
+          <div>
+            <h2 class="display">fund perps with BNB.</h2>
+            <p class="lede">
+              Deposit BNB into Aster and trade USDT perpetuals with a time-limited trading key.
+            </p>
+            <p class="note">Public deposits link the paying wallet and the trading account.</p>
+            <a class="btn big" href="/perps">Trade perps</a>
+          </div>
+          <div class="coin-anchor perps-coin" data-coin data-yaw="0.5" data-pitch="-0.3"></div>
+        </div>
+        <div class="book" data-book></div>
+      </section>
+
+      <section class="keys" id="keys" data-theme="light" data-bg="bone">
+        <div class="wrap keys-grid">
+          <div class="keys-copy">
+            <h2 class="display">your device holds the keys.</h2>
+            <p class="lede">
+              Your private wallet is encrypted in your browser. Blindside cannot reset your password or your
+              backup, so keep both.
+            </p>
+            <h3>A receipt for every payment</h3>
+            <p>
+              A private payment can produce a receipt that shows the recipient and the amount. Anyone you send
+              it to can check it. It never shows the sender.
+            </p>
+            <a class="btn big dark" href="/verify">Verify a payment</a>
+          </div>
+          <div class="keys-visual">
+            <div class="coin-anchor keys-coin" data-coin data-yaw="-0.9" data-pitch="0.2"></div>
+            <div class="receipt">
+              <div class="receipt-head">
+                <span>Receipt</span>
+                <span>Example</span>
+              </div>
+              <dl>
+                <div>
+                  <dt>Recipient</dt>
+                  <dd>0x51d0…77be</dd>
+                </div>
+                <div>
+                  <dt>Amount</dt>
+                  <dd>15.00 BNB</dd>
+                </div>
+                <div>
+                  <dt>Sender</dt>
+                  <dd><span class="bar"></span></dd>
+                </div>
+              </dl>
+              <div class="receipt-foot">Proof checked</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="end" data-theme="light" data-bg="orange">
+        <div class="wrap end-top">
+          <a class="btn big dark" href="/app">Open the app</a>
+          <nav aria-label="Footer">
+            <a href="/verify">Verify a payment</a>
+            <a href="/perps">Perps</a>
+            <a href="https://x.com/blindsidetools" target="_blank" rel="noopener noreferrer" aria-label="Blindside on X">X</a>
+            <a href="#top">Back to top</a>
+          </nav>
+        </div>
+        <div class="end-word display" aria-hidden="true"><span>blind</span>side</div>
+        <div class="coin-anchor end-coin" data-coin data-yaw="0" data-pitch="0"></div>
+      </footer>
+    </main>
+    <script type="module" src="/src/landing/main.ts"></script>
+  </body>
+</html>

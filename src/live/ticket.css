@@ -1,0 +1,115 @@
+.order-entry {
+  border-top: 1px solid var(--line);
+  padding: 20px 0 4px;
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.order-entry .line {
+  flex-wrap: wrap;
+}
+.order-entry h3 {
+  margin-bottom: 0;
+}
+.trade-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1.4fr auto;
+  gap: 14px;
+  align-items: end;
+}
+.trade-inputs label {
+  font-size: 13px;
+  display: grid;
+  gap: 7px;
+  color: var(--soft);
+}
+.trade-inputs input {
+  min-height: 46px;
+  color: white;
+}
+.trade-inputs .switch,
+.trade-inputs > .primary {
+  min-height: 46px;
+}
+.trade-inputs .switch {
+  display: flex;
+  gap: 4px;
+}
+.trade-inputs .switch button {
+  flex: 1;
+}
+.trade-inputs .switch .selected:first-child {
+  color: var(--green);
+}
+.trade-inputs .switch .selected:last-child {
+  color: var(--red);
+}
+.order-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--soft);
+}
+.order-option input[type='checkbox'] {
+  width: 16px;
+  min-width: 16px;
+  flex-shrink: 0;
+  accent-color: var(--accent);
+  margin: 2px 0;
+}
+.review-trade,
+.order-result {
+  display: grid;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+.review-trade .summary {
+  margin: 0;
+}
+.review-trade .summary b {
+  white-space: normal;
+  text-align: right;
+}
+.order-result {
+  background: #0c0d0f;
+  border-radius: 12px;
+  padding: 16px;
+}
+.order-result .link {
+  justify-self: start;
+}
+.review-trade code,
+.order-result code {
+  font-size: 12px;
+  color: var(--muted);
+}
+@media (max-width: 900px) {
+  .trade-inputs {
+    grid-template-columns: 1fr 1fr;
+  }
+  .trading-account form {
+    flex-wrap: wrap;
+  }
+  .trading-account form input {
+    flex: 1;
+    min-width: 210px;
+  }
+}
+@media (max-width: 560px) {
+  .trade-inputs .switch,
+  .trade-inputs > .primary {
+    grid-column: 1/-1;
+  }
+  .trade-inputs {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .trade-inputs label {
+    min-width: 0;
+  }
+  .trading-account form input {
+    min-width: 0;
+    flex: auto;
+  }
+}

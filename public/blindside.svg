@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 544 532" fill-rule="evenodd">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2=".25" y2="1">
+      <stop stop-color="#ffac50"/><stop offset=".39" stop-color="#ff8a11"/><stop offset=".68" stop-color="#df6303"/><stop offset="1" stop-color="#9a3a00"/>
+    </linearGradient>
+    <linearGradient id="cut" x1="0" y1="0" x2=".1" y2="1">
+      <stop stop-color="#682300"/><stop offset=".15" stop-color="#af4503"/><stop offset=".65" stop-color="#d46200"/><stop offset=".94" stop-color="#a94200"/><stop offset="1" stop-color="#ff8823"/>
+    </linearGradient>
+    <linearGradient id="orange" x1=".18" y1="0" x2=".42" y2="1">
+      <stop stop-color="#ff8a16"/><stop offset=".5" stop-color="#ff8306"/><stop offset="1" stop-color="#ff7e00"/>
+    </linearGradient>
+    <linearGradient id="bevel" x1=".2" y1="0" x2=".7" y2="1">
+      <stop stop-color="#ffe6bd"/><stop offset=".23" stop-color="#ff962f"/><stop offset=".67" stop-color="#ff8100"/><stop offset="1" stop-color="#ffa039"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx=".34" cy=".24" r=".8">
+      <stop stop-color="white"/><stop offset=".32" stop-color="#fffefa"/><stop offset=".54" stop-color="#faf5ee"/><stop offset=".72" stop-color="#e4ddd5"/><stop offset=".9" stop-color="#aea8a5"/><stop offset="1" stop-color="#857f7d"/>
+    </radialGradient>
+    <radialGradient id="spot"><stop stop-color="#fff"/><stop offset=".6" stop-color="#fffc"/><stop offset="1" stop-color="#fff0"/></radialGradient>
+  </defs>
+  <path fill="url(#edge)" d="M263 3C420 3 541 122 541 266S419 529 263 529A260 263 0 0 1 263 3ZM297 84V448C392 432 450 353 450 266S390 98 297 84Z"/>
+  <path fill="url(#cut)" d="M266 73Q281 74 301 82L301 450L266 461Z"/>
+  <path fill="url(#orange)" stroke="url(#bevel)" stroke-width="4" d="M262 6A259 260 0 1 1 262 526A259 260 0 1 1 262 6ZM275 76V456C375 451 452 368 452 266S375 81 275 76Z"/>
+  <path d="M95 72A259 259 0 0 1 368 31" stroke="url(#bevel)" stroke-width="4" fill="none" opacity=".82"/>
+  <path d="M277 453C312 452 340 444 368 426" fill="none" stroke="#ffdcad" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="374" cy="266" r="49" fill="url(#pearl)"/>
+  <circle cx="401" cy="249" r="6.6" fill="url(#spot)"/><circle cx="383" cy="268" r="4.5" fill="url(#spot)"/>
+</svg>

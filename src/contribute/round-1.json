@@ -1,0 +1,15 @@
+{
+  "circuitHash": "0xb22092f050269d5d72c04564d593f14f95bb6f3dd3efb91270d87371a1970d29",
+  "wasm": {
+    "bytes": 2889059,
+    "sha256": "6e6d76a403a403158a38ec06a7f0bc6352e10cae03a4ba39ef759c1d5b9d7b80"
+  },
+  "contributions": [
+    {
+      "name": "Stealth initial contribution",
+      "type": 0,
+      "hash": "6931c04c2bdbbd52f5114a6df86f0632234b7f400d36b9aa871c36675837235f4e21aef38ffaf91ddd1bde0ff112a49416a53a854ea02cab3556679cb43c0958"
+    }
+  ],
+  "transcriptHash": "0x7d89c37f8b15fbf4b5bfa9d100f4ef26da85850dee4d27928ad56059b8ecf9fe"
+}

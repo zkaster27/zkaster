@@ -1,0 +1,31 @@
+.trade-duration,
+.leverage-edit,
+.leverage-edit label {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: var(--soft);
+  font-size: 13px;
+}
+.trade-duration select {
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: inherit;
+  max-width: 100%;
+}
+.trade-leverage {
+  display: grid;
+  min-width: 0;
+  gap: 9px;
+  justify-items: start;
+}
+.trade-leverage .link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.leverage-edit input:not([type='range']) {
+  width: 84px;
+  padding: 10px;
+}
